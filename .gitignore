@@ -1,0 +1,9 @@
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
